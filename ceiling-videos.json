@@ -9,5 +9,12 @@
       "videoId": "-cDNZH16PX8",
       "start": 0
     }
+  },
+  "tafsir": {
+    "1:1:1:4": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/5bf9a38da12a92a6b013e2262b32078d7d65d79ade7c750e5d34976c5f28a571.wav",
+      "first": 1,
+      "last": 3
+    }
   }
 }
