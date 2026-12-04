@@ -460,6 +460,138 @@
       "first": 106,
       "last": 108,
       "bytes": 516428
+    },
+    "17:2:109:110": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/445b20bf539dbb67fa009b768bbbf50c28baa78fb3e45e189149e76513923227.mp3",
+      "first": 109,
+      "last": 110,
+      "bytes": 470924
+    },
+    "17:2:111:112": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/3ec8fafdd248fe75ed35422dc6d9f9a8d81a38fdc0d84712288b31f9407f4354.mp3",
+      "first": 111,
+      "last": 112,
+      "bytes": 417932
+    },
+    "18:2:113:113": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/7d17575e44f1f4b64968c5ea19b9fd9b735b0e0b54461b05a68426107541a376.mp3",
+      "first": 113,
+      "last": 113,
+      "bytes": 457964
+    },
+    "18:2:114:115": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/37567d438178a18d1b9ee702a3e2903dce7c12c9a13b4f8ad3f28caaaf662981.mp3",
+      "first": 114,
+      "last": 115,
+      "bytes": 533708
+    },
+    "18:2:116:117": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/439ee9e029dee322230e6012301e23b6e9ffcc3754dcb3320fb485740fd8dddf.mp3",
+      "first": 116,
+      "last": 117,
+      "bytes": 456236
+    },
+    "18:2:118:119": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/1826ee555d53fc944e431e4ae8ef8531372ed7cacbe713745550ff2e80f4bfc1.mp3",
+      "first": 118,
+      "last": 119,
+      "bytes": 657260
+    },
+    "19:2:120:121": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/a025a2492ff56e0bb8182b1c5842e345356b2bfd86049a787d104d4a27d8e866.mp3",
+      "first": 120,
+      "last": 121,
+      "bytes": 551276
+    },
+    "19:2:122:123": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/408a78223dee67906d140ed1c331cdd32b55a927d30b95690fbe615025d91a6e.mp3",
+      "first": 122,
+      "last": 123,
+      "bytes": 419084
+    },
+    "19:2:124:124": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/15169f0c21de5ac9c52d2c8e82a13ddd47d486aefadf5379cebe6f6cc0e69a12.mp3",
+      "first": 124,
+      "last": 124,
+      "bytes": 698444
+    },
+    "19:2:125:126": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/e969c04aeff55242ebfc62c32884effcc3f7ba807da42dea217841e604c7e546.mp3",
+      "first": 125,
+      "last": 126,
+      "bytes": 483020
+    },
+    "20:2:127:129": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/8f48f845968640d17b4b29574cd153598a320f85c1cf4f4d5680c3cbf9e955af.mp3",
+      "first": 127,
+      "last": 129,
+      "bytes": 778220
+    },
+    "20:2:130:131": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/3943c74a1301b5ddbde9cf74e750dac03b1fec6135446da15c6b06e43621b98c.mp3",
+      "first": 130,
+      "last": 131,
+      "bytes": 445868
+    },
+    "20:2:132:133": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/d13d7d855e53a4f8f3222c3968661896909e17361762c910cf77b867a4a2d811.mp3",
+      "first": 132,
+      "last": 133,
+      "bytes": 531692
+    },
+    "20:2:134:134": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/e5735cd3731e3583aa4551f79b8666f0a86e1f1f8b8022978ef67aa340f7a6b7.mp3",
+      "first": 134,
+      "last": 134,
+      "bytes": 379916
+    },
+    "21:2:135:137": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/971ca7250ad9d70766e3085af27eb99a77430daa07f1493cce96dd31964112c4.mp3",
+      "first": 135,
+      "last": 137,
+      "bytes": 510956
+    },
+    "21:2:138:139": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/06d1b13984ced69b0dc7c74643f0068e71ddd59ebed2e13119b0748ec9de1d99.mp3",
+      "first": 138,
+      "last": 139,
+      "bytes": 490796
+    },
+    "21:2:140:141": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/739a63c4bfdb9dd6064f5b53ea5a757abf912dfc041b89ec94963fa877f6f55c.mp3",
+      "first": 140,
+      "last": 141,
+      "bytes": 468332
+    },
+    "22:2:142:143": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/cfd36c48aca43c4484c48617863d50ab8124c390c88b1b9dc20339757f7e808e.mp3",
+      "first": 142,
+      "last": 143,
+      "bytes": 744812
+    },
+    "22:2:144:145": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/da109ae5d99197aa4e16e9a29894316fa1d87ccad9171edc975b2c10e577d99a.mp3",
+      "first": 144,
+      "last": 145,
+      "bytes": 596492
+    },
+    "23:2:146:147": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/c388fd13e5d6c1601ea9349fed2d2f0312df1447c404bd75b83b39b5177af1eb.mp3",
+      "first": 146,
+      "last": 147,
+      "bytes": 362348
+    },
+    "23:2:148:150": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/70148b0effc6957eea5a0a3f84917218a97f36cfd112d96dd1375fd8c8f42d43.mp3",
+      "first": 148,
+      "last": 150,
+      "bytes": 461132
+    },
+    "23:2:151:152": {
+      "url": "https://github.com/drebrahimewida-ops/knouz-content/releases/download/tafsir-audio-1/d2d60352aa80121d803a5063e30bb19875b6b3fed86dc96b4dec5b72a7f6edc8.mp3",
+      "first": 151,
+      "last": 152,
+      "bytes": 722348
     }
   }
 }
